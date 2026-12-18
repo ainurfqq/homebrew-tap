@@ -2,8 +2,8 @@
 class Hush < Formula
   desc "Local-first meeting notes for macOS: no bot, on-device transcript, any AI"
   homepage "https://github.com/ainurfqq/hush"
-  url "https://github.com/ainurfqq/hush/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "835cc657682591b2c763d2fe5081e9470327c53d4b30a1255965bf89cc989091"
+  url "https://github.com/ainurfqq/hush/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "0d8ae2d19d3ad76db6222ef7c3c279075c6381e99a9dce964572deefd68c9f0f"
   license "MIT"
 
   depends_on arch: :arm64
